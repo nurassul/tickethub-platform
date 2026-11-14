@@ -121,7 +121,7 @@ docker compose up -d --no-deps booking-api
 
 Observability components are included in Compose. Complete trace propagation, dashboards, and metrics coverage across every service are still being verified; see [architecture](docs/architecture.md).
 
-## Tests
+## Tests.
 
 The current source contains **13 notification tests**: 4 Mockito tests for the sender and 9 MongoDB integration tests for task ownership and state transitions. Other domains still need automated scenario coverage. See the [test guide](docs/testing.md) for requirements and the coverage inventory.
 
