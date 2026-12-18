@@ -10,7 +10,6 @@ import java.time.Duration;
 @Configuration
 public class GatewayHttpClientConfig {
 
-
     @Bean
     public HttpClientCustomizer customizer() {
         return httpClient -> {

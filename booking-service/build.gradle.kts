@@ -1,4 +1,6 @@
 import com.google.protobuf.gradle.*
+extra["testcontainers.version"] = "1.21.4"
+
 
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
@@ -18,6 +20,10 @@ dependencies {
     implementation("com.google.protobuf:protobuf-java:4.30.2")
 
     compileOnly("javax.annotation:javax.annotation-api:1.3.2")
+
+    testImplementation("org.testcontainers:junit-jupiter")
+    testImplementation("org.testcontainers:postgresql")
+    testImplementation("org.springframework.boot:spring-boot-testcontainers")
 
 }
 
